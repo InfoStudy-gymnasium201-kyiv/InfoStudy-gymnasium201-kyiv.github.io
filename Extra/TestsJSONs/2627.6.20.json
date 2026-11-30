@@ -53,15 +53,15 @@
       "left_items": [
         {
           "id": 1,
-          "text": "&lt;h1&gt;"
+          "text": "‹h1›"
         },
         {
           "id": 2,
-          "text": "&lt;p&gt;"
+          "text": "‹p›"
         },
         {
           "id": 3,
-          "text": "&lt;a&gt;"
+          "text": "‹a›"
         }
       ],
       "right_items": [
@@ -91,15 +91,15 @@
       "left_items": [
         {
           "id": 1,
-          "text": "&lt;img&gt;"
+          "text": "‹img›"
         },
         {
           "id": 2,
-          "text": "&lt;ul&gt;"
+          "text": "‹ul›"
         },
         {
           "id": 3,
-          "text": "&lt;title&gt;"
+          "text": "‹title›"
         }
       ],
       "right_items": [
@@ -141,19 +141,19 @@
       "options": [
         {
           "key": "А",
-          "text": "&lt;p&gt;&lt;li&gt;Пункт&lt;/li&gt;&lt;/p&gt;"
+          "text": "‹p›‹li› Пункт‹/li›‹/p›"
         },
         {
           "key": "Б",
-          "text": "&lt;a&gt;&lt;li&gt;Пункт&lt;/li&gt;&lt;/a&gt;"
+          "text": "‹a›‹li› Пункт‹/li›‹/a›"
         },
         {
           "key": "В",
-          "text": "&lt;h1&gt;&lt;li&gt;Пункт&lt;/li&gt;&lt;/h1&gt;"
+          "text": "‹h1›‹li› Пункт‹/li›‹/h1›"
         },
         {
           "key": "Г",
-          "text": "&lt;ol&gt;&lt;li&gt;Пункт&lt;/li&gt;&lt;/ol&gt;"
+          "text": "‹ol›‹li› Пункт‹/li›‹/ol›"
         }
       ]
     },
@@ -181,19 +181,19 @@
       "options": [
         {
           "key": "А",
-          "text": "&lt;/p&gt;"
+          "text": "‹/ p›"
         },
         {
           "key": "Б",
-          "text": "[p]"
+          "text": "[ p]"
         },
         {
           "key": "В",
-          "text": "&lt;p&gt;"
+          "text": "‹ p›"
         },
         {
           "key": "Г",
-          "text": "&lt;p/&gt;"
+          "text": "‹ p/›"
         }
       ]
     },
@@ -216,7 +216,7 @@
     {
       "id": 9,
       "type": "fill_in_blanks",
-      "question": "У записі &lt;a href=\"https://example.com\"&gt;Перейти&lt;/a&gt; атрибут [пропуск 1] містить адресу, на яку веде посилання.",
+      "question": "У записі ‹a href=\"https://example.com\"› Перейти‹/a› атрибут [пропуск 1] містить адресу, на яку веде посилання.",
       "correct_answer": [
         "href"
       ],
